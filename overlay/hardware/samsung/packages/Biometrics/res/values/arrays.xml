@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!--
+         AOD brightness thresholds matching Samsung's 2/10/30/60 nit buckets.
+         Overlaid per device from the panel's aod_candela_map_table.
+    -->
+    <integer-array name="config_aodBrightnessValues">
+        <item>1</item>
+        <item>14</item>
+        <item>33</item>
+        <item>56</item>
+    </integer-array>
+</resources>
