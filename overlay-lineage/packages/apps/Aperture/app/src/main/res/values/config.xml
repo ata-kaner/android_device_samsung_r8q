@@ -27,8 +27,16 @@
              </string-array>
     -->
     <string-array name="config_additionalVideoConfigurations">
-        <item>0</item>  <item>hd|fhd|uhd</item>  <item>30</item> <!-- Main rear camera -->
-        <item>1</item>  <item>hd|fhd|uhd</item>  <item>30</item> <!-- Front camera 1x-1.2x -->
-        <item>2</item>  <item>hd|fhd|uhd</item>  <item>30</item> <!-- Wide angle camera -->
+        <item>0</item>  <item>hd|fhd|uhd</item>  <item>30</item>    <!-- Main rear camera -->
+        <item>0</item>  <item>fhd|uhd</item>     <item>60</item>    <!-- Main rear camera 60fps -->
+        <item>1</item>  <item>hd|fhd|uhd</item>  <item>30</item>    <!-- Front camera -->
+        <item>1</item>  <item>fhd|uhd</item>     <item>60</item>    <!-- Front camera 60fps -->
+        <item>2</item>  <item>hd|fhd|uhd</item>  <item>30</item>    <!-- Ultra-wide camera -->
+        <item>52</item> <item>hd|fhd|uhd</item>  <item>30</item>    <!-- Telephoto 3x camera -->
+    </string-array>
+
+    <!-- List of ID of auxiliary cameras that must be ignored by the app. -->
+    <string-array name="config_ignoredAuxCameraIds">
+        <item>3</item>
     </string-array>
 </resources>
