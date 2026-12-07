@@ -1,3 +1,6 @@
+# Brightness
+ro.vendor.sensors.als_leak_coeff=0.0853
+
 # Fingerprint
 ro.vendor.fingerprint.type=udfps_optical
 ro.vendor.fingerprint.screen_off_press_delay=200

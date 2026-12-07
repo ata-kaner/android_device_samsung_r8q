@@ -90,7 +90,7 @@
     </hdrBrightnessConfig>
 
     <lightSensor>
-        <type>com.samsung.sensor.physical_light</type>
+        <type>com.samsung.sensor.auto_brightness</type>
     </lightSensor>
 
     <defaultDozeBrightness>0.0288</defaultDozeBrightness>

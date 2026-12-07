@@ -69,9 +69,13 @@ PRODUCT_PACKAGES += \
 
 # Sensors
 PRODUCT_PACKAGES += \
+    als_luma_sampler \
     sensors.protos \
     sensors.r8q \
     sensors.samsung
+
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    ro.als.sampling_rect=377,8,451,82
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf
