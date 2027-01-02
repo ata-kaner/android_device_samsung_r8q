@@ -113,6 +113,12 @@
     <integer name="config_screenBrightnessDim">13</integer>
     <item name="config_screenBrightnessDimFloat" format="float" type="dimen">0.050980393</item>
 
+    <!-- Screen brightness used to dim the screen while dozing in a very low power state.
+         May be less than the minimum allowed brightness setting
+         that can be set by the user. -->
+    <integer name="config_screenBrightnessDoze">8</integer>
+    <item name="config_screenBrightnessDozeFloat" format="float" type="dimen">0.0288</item>
+
     <!-- Default screen brightness setting set.
          -2 is invalid so setting will resort to int value specified above.
          Must be in the range specified by minimum and maximum. -->
